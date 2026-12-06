@@ -97,6 +97,7 @@ Please submit a pull request if there is any material that you think should be i
 - [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html)
 - [Books propose](https://cakebytheoceanluo.github.io/2020/03/10/books/)
 - [what is database and its types](https://www.scaler.com/topics/dbms/what-is-database/)
+- [cloud-data-status-mcp](https://github.com/theluckystrike/cloud-data-status-mcp) - Zero-key MCP server for inspecting live operational status across managed cloud data platforms.
 
 ## SQL & Relation Algebra
 
