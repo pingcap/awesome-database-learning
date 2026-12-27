@@ -97,6 +97,7 @@ Please submit a pull request if there is any material that you think should be i
 - [The Internals of PostgreSQL](http://www.interdb.jp/pg/index.html)
 - [Books propose](https://cakebytheoceanluo.github.io/2020/03/10/books/)
 - [what is database and its types](https://www.scaler.com/topics/dbms/what-is-database/)
+- [Designing Data-Intensive Applications Notes](https://subygan.com/tech/practice/ddia/), detailed notes on chapters 1 to 5 of Kleppmann's Designing Data-Intensive Applications by Suriya Ganesh
 
 ## SQL & Relation Algebra
 
